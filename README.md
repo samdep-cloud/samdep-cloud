@@ -22,7 +22,7 @@ AWS Certified Machine Learning Engineer • AWS Certified Machine Learning Speci
   NHANES + synthetic EHR data → LightGBM + survival analysis + Streamlit dashboard (launching Dec 2025)
 
 #### Certifications:
-AWS ML Engineer • AWS Cloud Practitioner • Databricks Lakehouse Fundamentals • Epic Caboodle (in progress) • Alteryx
+AWS ML Engineer • AWS ML Specialty • AWS Cloud Practitioner • Databricks Lakehouse Fundamentals • Alteryx
 
 #### Tools I live in:
 AWS (Lambda, Glue, EC2, SageMaker) • Python • SQL • Docker • GitHub Actions • dbt • Databricks • Streamlit • Hugging Face • Salesforce NPSP • Salesforce HealthCloud • Google Analytics
