@@ -15,11 +15,6 @@ AWS Certified Machine Learning Engineer • AWS Certified Machine Learning Speci
   Designed & executed embeddings + semantic similarity using secure in-house LLM pipeline (HF on EC2 in private VPC)
 - **Suicide-Risk Lexicon** – Salesforce → Athena CI/CD pipeline for instant researcher queries
 
-#### Live / In-progress clinical ML projects
-- **Sepsis Early-Warning System** – MIMIC-IV + Databricks (full medallion)  
-  Live demo → (in-progress) • XGBoost + SHAP • clinician-friendly
-- **Diabetes Risk Prediction** – current BU coursework (in progress)  
-  NHANES + synthetic EHR data → LightGBM + survival analysis + Streamlit dashboard (launching Dec 2025)
 
 #### Certifications:
 AWS ML Engineer • AWS ML Specialty • AWS Cloud Practitioner • Databricks Lakehouse Fundamentals • Alteryx
