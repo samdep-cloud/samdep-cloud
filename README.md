@@ -2,7 +2,7 @@
 
 I’m a data engineer who builds AWS data platforms, event-driven pipelines, and applied ML systems.
 
-At a healthcare nonprofit, I built an AWS data platform, automating the processing and redaction of sensitive patient data, and deployed an ML model to help prioritize incoming inquiries. I’m currently building LLM-powered applications and completing my MS in Data Science & AI at Boston University.
+At a healthcare nonprofit, I built an AWS data platform, automating the processing and redaction of sensitive clinical and patient data, and deployed an ML model to help score and prioritize incoming patient inquiries. I’m currently building LLM-powered applications and completing my MS in Data Science & AI at Boston University.
 
 ### Featured projects
 
