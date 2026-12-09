@@ -2,13 +2,14 @@
 
 I’m a data engineer who builds AWS data platforms, event-driven pipelines, and applied ML systems.
 
-At a healthcare nonprofit, I built an AWS data platform, automating the processing and redaction of sensitive clinical and patient data, and deployed an ML model to help score and prioritize incoming patient inquiries. I’m currently building LLM-powered applications and completing my MS in Data Science & AI at Boston University.
+At a healthcare company, I built an AWS data platform from the ground up, developed automated data pipelines, and deployed ML models to support clinical operations and patient prioritization. I’m currently building LLM-powered applications and completing my MS in Data Science & AI at Boston University.
 
 ### Featured projects
 
+- **[Geospatial Traffic Lakehouse](https://github.com/samdep-cloud/geospatial-traffic-lakehouse)** — An AWS and Databricks lakehouse that processes public traffic crash data using PySpark and Delta Lake, with H3 spatial indexing, incremental upserts, deterministic deduplication, and idempotent batch processing.
 - **[Marketing & Sales Data Platform](https://github.com/samdep-cloud/marketing-sales-data-platform)** — An event-driven AWS pipeline that ingests Close CRM webhooks, enriches lead records using SQS and Lambda, writes them to S3, and sends new-lead alerts to Slack.
-- **[Continuum Resource Navigator](https://github.com/samdep-cloud/continuum-resource-navigator)** — An LLM-powered app I’m building to help clinicians find support resources for their patients. I’m integrating data from real service providers so the app can rank programs, explain why each one fits, and ask follow-up questions when it needs more information.
+- **[Continuum Resource Navigator](https://github.com/samdep-cloud/continuum-resource-navigator)** — An applied AI engineering project exploring retrieval-augmented generation (RAG), vector search, structured LLM outputs, and multi-source data ingestion within a Python and FastAPI application.
 
-**Tools I use** · Python, SQL, AWS, Apache Iceberg, Docker, and FastAPI
+**Tools I use** · Python, SQL, AWS, PySpark, Databricks, Delta Lake, Apache Iceberg, Docker, and FastAPI
 
 [LinkedIn](https://www.linkedin.com/in/sarah-depalma-23239263/)
