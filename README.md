@@ -6,9 +6,9 @@ At a healthcare company, I built an AWS data platform from the ground up, develo
 
 ### Featured projects
 
-- **[Geospatial Traffic Lakehouse](https://github.com/samdep-cloud/geospatial-traffic-lakehouse)** — An AWS and Databricks lakehouse that processes public traffic crash data using PySpark and Delta Lake, with H3 spatial indexing, incremental upserts, deterministic deduplication, and idempotent batch processing.
-- **[Marketing & Sales Data Platform](https://github.com/samdep-cloud/marketing-sales-data-platform)** — An event-driven AWS pipeline that ingests Close CRM webhooks, enriches lead records using SQS and Lambda, writes them to S3, and sends new-lead alerts to Slack.
-- **[Continuum Resource Navigator](https://github.com/samdep-cloud/continuum-resource-navigator)** — An applied AI engineering project exploring retrieval-augmented generation (RAG), vector search, structured LLM outputs, and multi-source data ingestion within a Python and FastAPI application.
+- **[Geospatial Traffic Lakehouse](https://github.com/samdep-cloud/geospatial-traffic-lakehouse)** - An AWS and Databricks lakehouse that processes public traffic crash data using PySpark and Delta Lake, with H3 spatial indexing, incremental upserts, deterministic deduplication, and idempotent batch processing.
+- **[Marketing & Sales Data Platform](https://github.com/samdep-cloud/marketing-sales-data-platform)** - An event-driven AWS pipeline that ingests Close CRM webhooks, enriches lead records using SQS and Lambda, writes them to S3, and sends new-lead alerts to Slack.
+- **[Continuum Resource Navigator](https://github.com/samdep-cloud/continuum-resource-navigator)** - An applied AI engineering project exploring retrieval-augmented generation (RAG), vector search, structured LLM outputs, and multi-source data ingestion within a Python and FastAPI application.
 
 **Tools I use** · Python, SQL, AWS, PySpark, Databricks, Delta Lake, Apache Iceberg, Docker, and FastAPI
 
