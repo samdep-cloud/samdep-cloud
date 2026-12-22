@@ -4,7 +4,7 @@ As the founding data and platform engineer at a non-profit healthcare organizati
 
 ### Featured projects
 
-- **[Continuum AI Resource Navigator](https://github.com/samdep-cloud/continuum-resource-navigator)**: A Python/FastAPI application using retrieval-augmented generation (RAG), vector search, structured LLM outputs, and multi-source data ingestion.
+- **[LLM Resource Matching Service](https://github.com/samdep-cloud/continuum-resource-navigator)**: A Python/FastAPI application using retrieval-augmented generation (RAG), vector search, structured LLM outputs, and multi-source data ingestion.
 - **[Geospatial Traffic Lakehouse](https://github.com/samdep-cloud/geospatial-traffic-lakehouse)**: An AWS and Databricks lakehouse for public traffic crash data, built with PySpark and Delta Lake, featuring H3 spatial indexing, incremental upserts, deterministic deduplication, and idempotent batch processing.
 - **[Marketing & Sales Data Platform](https://github.com/samdep-cloud/marketing-sales-data-platform)**: An event-driven AWS pipeline that ingests Close CRM webhooks, enriches leads with SQS and Lambda, lands them in S3, and sends new-lead alerts to Slack.
 
