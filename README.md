@@ -1,6 +1,6 @@
 Data and platform engineer who builds AWS data platforms, event-driven pipelines, and applied ML systems.
 
-As the lead platform engineer at a healthcare organization, I built an AWS-native data platform from the ground up, including automated ingestion pipelines and production ML models that helped clinical teams prioritize outreach. I'm currently building LLM-powered applications and completing my MS in Data Science & AI at Boston University.
+As the founding data and platform engineer at a non-profit healthcare organization, I built an AWS-native data platform from the ground up, including automated ingestion pipelines and production ML models that helped clinical teams prioritize outreach. I'm currently building LLM-powered applications and completing my MS in Data Science & AI at Boston University.
 
 ### Featured projects
 
